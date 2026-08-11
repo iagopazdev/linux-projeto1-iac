@@ -1,6 +1,6 @@
 # Linux Projeto 1 - IaC
-
 Este repositório contém o primeiro projeto prático do curso de Linux Fundamentals da DIO, com foco em infraestrutura como código (IaC) usando Shell Script.
+Obs: Este Readme foi atualizado com ajuda de IA, revisado pelo autor.
 
 ## Objetivo
 
